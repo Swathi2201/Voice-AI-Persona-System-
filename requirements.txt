@@ -1,0 +1,10 @@
+numpy
+sounddevice
+scipy
+faster-whisper
+silero-vad
+ollama
+pydantic
+python-dotenv
+librosa
+Piper-TTS
